@@ -44,9 +44,41 @@
 `“spoke, never give up. ”`
   <p align="center">
    ‎ ‎    ‎ ‎    ‎    ‎ ‎ ‎    ‎ ‎   ‎ ‎    ‎    ‎ ‎ ‎    ‎ ‎   ‎ ‎    ‎    ‎ ‎ ‎    ‎ ‎ ‎- Commander _
-   
+
+  <details>
+  <summary>BOUNDARIES.</summary>
+<p align="center">
+.         ⤷    ﹒  ʙᴏᴜɴᴅᴀʀɪᴇꜱ     🗝️
+
+➖ Dont interact with me if you’re bb or in problematic media  (basic dni shi)
+
+➖ Don’t use she/her or other girl pronouns on me please,  I’m ftm and I am  more comfortable with he/him
+
+➖ Only interact with me if you’re 14+
+
+➖ I don’t follow people randomly, so don’t expect me to follow you back sorry
+
+➖ Also, My English is really bad so sorry if I have grammar mistakes 
+
+➖ Please don’t make fun of my interests if I don’t know you, It makes me feel really uncomfortable and awkward
+
+➖ Don’t take inspo or copy my outfits
+
+➖ I block freely 
+
+   <p align="center">
+  <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581509319617413331/Untitled256_20261213111443.png?ex=6b1f5ed4&is=6b1e0d54&hm=065a3e673f999e25c25174ed11eb1be71f3da3b7ccfe8af787211ab27c270eb5&" width="400">
+</p>
+
+</details>
+
 <p align="center">
   <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581473228080025663/IMG_2554.gif?ex=6b1f3d37&is=6b1debb7&hm=d9ae4b77b37c31cb08d0b9411fdc89d6a9dbe30deeb887ca308cb2350bbf9620&" alt="Description" width="750">
 </p>
 
-   
+<p align="center">
+<a href="https://hits.sh/github.com/githubNULL-COMMANDER/"><img alt="Hits" src="https://hits.sh/github.com/githubNULL-COMMANDER.svg?view=today-total&style=flat-square&label=gates&color=1d1d1d&labelColor=000000"/></a>
+
+<p align="center">
+  <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581488511507234838/Untitled253_20261213084841.png?ex=6b1f4b73&is=6b1df9f3&hm=72fee782bf059fb29dfb69e178f1c241accc7f93c66bec956f014a383eb4005f&" alt="Description" width="750">
+</p>   
