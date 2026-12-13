@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581500569632374915/Untitled251_20261213082549.png?ex=6b1f56ae&is=6b1e052e&hm=6f1370bfda5961b8634440b4240a7f2c3414a068d0bfdc39fda57b722e49b075&" alt="Description" width="750">
+  <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581473228080025663/IMG_2554.gif?ex=6b1f3d37&is=6b1debb7&hm=d9ae4b77b37c31cb08d0b9411fdc89d6a9dbe30deeb887ca308cb2350bbf9620&" alt="Description" width="750">
 </p>
 
 <p align="center">
@@ -18,5 +18,5 @@
   <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581503011954499594/Untitled255_20261213104943.png?ex=6b1f58f4&is=6b1e0774&hm=67969e4175313a4c553fa19aa155c5cf39e33f206ba2c7613f40a19915b6dc75&" alt="Description" width="500">
 </p>
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581475247117312132/IMG_2551.gif?ex=6b1f3f19&is=6b1ded99&hm=af4300fe6cc7599a6b615d79624c78180667de1913633b85c898b83c872cafb3&" alt="Description" width="400">
+  <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581504363556245575/IMG_2560.gif?ex=6b1f5a37&is=6b1e08b7&hm=653de207f868f3f3c27d9bc27597bac446f5e67e250cfa39c0564385cbb7acf5&" alt="Description" width="400">
 </p>
