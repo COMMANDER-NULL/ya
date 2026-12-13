@@ -18,5 +18,5 @@
   <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581503011954499594/Untitled255_20261213104943.png?ex=6b1f58f4&is=6b1e0774&hm=67969e4175313a4c553fa19aa155c5cf39e33f206ba2c7613f40a19915b6dc75&" alt="Description" width="500">
 </p>
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581475247117312132/IMG_2551.gif?ex=6b1f3f19&is=6b1ded99&hm=af4300fe6cc7599a6b615d79624c78180667de1913633b85c898b83c872cafb3&" alt="Description" width="500">
+  <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581475247117312132/IMG_2551.gif?ex=6b1f3f19&is=6b1ded99&hm=af4300fe6cc7599a6b615d79624c78180667de1913633b85c898b83c872cafb3&" alt="Description" width="400">
 </p>
