@@ -3,6 +3,9 @@
   <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581472980309901403/Untitled253_20261213084838.png?ex=6b1f3cfc&is=6b1deb7c&hm=9715721f6c389fcc564daf8c43c05f1ba6b26ad4a862e80d74e180d09241e630&" alt="Description" width="750">
 </p>
 
+<p align="center">
+   <a href="https://hits.sh/github.com/githubNULL-COMMANDER/"><img alt="Hits" src="https://hits.sh/github.com/githubNULL-COMMANDER.svg?style=plastic&label=null&color=000000&labelColor=000000"/></a>
+</p>
 
 <p align="center">
   <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581473228080025663/IMG_2554.gif?ex=6b1f3d37&is=6b1debb7&hm=d9ae4b77b37c31cb08d0b9411fdc89d6a9dbe30deeb887ca308cb2350bbf9620&" alt="Description" width="750">
@@ -20,3 +23,25 @@
 <p align="center">
   <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581504363556245575/IMG_2560.gif?ex=6b1f5a37&is=6b1e08b7&hm=653de207f868f3f3c27d9bc27597bac446f5e67e250cfa39c0564385cbb7acf5&" alt="Description" width="400">
 </p>
+
+<p align="center">
+                                            𓏼₊⏔⏔⏔ ♡ C/F  ⏔⏔⏔₊𓏼
+
+ <p align="center">    
+                           ♡︎  close 
+<p align="center">
+                 ➖      @leonsbear  @godevanpilled @kobitoes @hana_neeee 
+<p align="center">
+                           ♡︎   friends 
+<p align="center">
+          ➖              @zazaerqe @keleatskelp @kysdusk @shark_0505  @hailumii @hm_2408                                              @sosp5w4 @.lee_ly @nerdycurtis @iod1n @777.pot  @zennyapplejuice  , etc !
+
+
+   <p align="center">
+  <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581475338750263296/Untitled250_20261213074945.png?ex=6b1f3f2f&is=6b1dedaf&hm=5e5bdb7b514b8bbe4053ccfb41787f3c2fa6681bcdb90e16ca29297bcd4ae934&" width="500">
+</p>
+<p align="center">
+`“spoke, never give up. ”`
+  <p align="center">
+   ‎ ‎    ‎ ‎    ‎    ‎ ‎ ‎    ‎ ‎   ‎ ‎    ‎    ‎ ‎ ‎    ‎ ‎   ‎ ‎    ‎    ‎ ‎ ‎    ‎ ‎ ‎- Commander _
+   
